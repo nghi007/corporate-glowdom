@@ -54,7 +54,7 @@ export default function Home() {
           <a href="#partners">Partner</a>
           <a href="#about">About</a>
         </nav>
-        <a className="nav-cta" href="mailto:hello@irca-glowdom.africa">
+        <a className="nav-cta" href="mailto:hello@glowdom.com">
           Enter the command room <Arrow />
         </a>
       </header>
@@ -151,7 +151,7 @@ export default function Home() {
         </div>
         <div className="audience-list">
           {audiences.map(([name, copy], i) => (
-            <a href={`mailto:hello@irca-glowdom.africa?subject=${encodeURIComponent(name + " partnership enquiry")}`} key={name}>
+            <a href={`mailto:hello@glowdom.com?subject=${encodeURIComponent(name + " partnership enquiry")}`} key={name}>
               <span>0{i + 1}</span><div><h3>{name}</h3><p>{copy}</p></div><b>↗</b>
             </a>
           ))}
@@ -171,13 +171,13 @@ export default function Home() {
         <p className="section-kicker light">THE NEXT 100 YEARS START NOW</p>
         <h2>Build sovereign.<br /><em>Build to last.</em></h2>
         <p>Let’s create the intelligence infrastructure Africa will own, govern and compound for generations.</p>
-        <a className="button primary" href="mailto:hello@irca-glowdom.africa">Start a strategic conversation <Arrow /></a>
+        <a className="button primary" href="mailto:hello@glowdom.com">Start a strategic conversation <Arrow /></a>
       </section>
 
       <footer>
         <div className="footer-brand"><Image src="/glowdom_logo.png" alt="" width={130} height={85} /><p>Africa’s AI Command Layer.<br />Built in Namibia. Built for Alkebulan.</p></div>
         <div><p>EXPLORE</p><a href="#architecture">Architecture</a><a href="#products">Products</a><a href="#partners">Partner</a></div>
-        <div><p>CONNECT</p><a href="https://www.irca-glowdom.africa">irca-glowdom.africa</a><a href="mailto:hello@irca-glowdom.africa">Email us</a></div>
+        <div><p>CONNECT</p><a href="https://glowdom.com">glowdom.com</a><a href="mailto:hello@glowdom.com">Email us</a></div>
         <div className="footer-end"><strong>EXECUTE.</strong><span>© 2026 IRCA Glowdom</span></div>
       </footer>
     </main>
